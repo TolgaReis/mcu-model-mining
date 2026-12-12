@@ -1,0 +1,2 @@
+name,url,sha256
+hello_world_int8,https://raw.githubusercontent.com/tensorflow/tflite-micro/main/tensorflow/lite/micro/examples/hello_world/models/hello_world_int8.tflite,
