@@ -1,0 +1,22 @@
+data/raw/
+*.tflite
+*.zip
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+paper/*.aux
+paper/*.log
+paper/*.out
+paper/*.bbl
+paper/*.blg
+paper/*.synctex.gz
+
+build/
+sdkconfig.old
+
+.DS_Store
+.vscode/
